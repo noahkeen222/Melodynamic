@@ -19,7 +19,7 @@ virtual_network = {
 }
 
 subnet_interface = {
-  name = "vnet-dev"
+  name = "subnet-interface"
   
 }
 

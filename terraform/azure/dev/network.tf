@@ -17,7 +17,7 @@ resource "azurerm_subnet" "subnet_interface" {
     name = "function-app-delegation"
 
     service_delegation {
-      name    = "Microsoft.Web/serverFarms"
+      name    = "Microsoft.App/environments"
       actions = [
         "Microsoft.Network/virtualNetworks/subnets/action", 
         ]
